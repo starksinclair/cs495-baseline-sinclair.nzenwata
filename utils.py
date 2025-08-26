@@ -1,27 +1,11 @@
-# This is a sample Python script.
-
-
-# Press ⌃R to execute it or replace it with your code.
-# Press Double ⇧ to search everywhere for classes, files, tool windows, actions, and settings.
-
-def add(a, b):
-    return a + b
-
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    return f'Hi, {name}!'
-
-def normalize_and_count(s, token):
-    return ''
-
-def first_unique_char(s):
-    return s
-
-def slugify(s):
-    return s
+def normalize_and_count(s: str, token: str):
+    normalized_str = s.strip().lower().split()
+    count = normalized_str.count(token.strip().lower())
+    print(f'Normalized {normalized_str} count: {count}')
+    return normalized_str, count
 
 # Press the green button in the gutter to run the script.
 if __name__ == '__main__':
-    print_hi('PyCharm')
+    normalize_and_count('  Hello   world!  ', 'world!')
 
 # See PyCharm help at https://www.jetbrains.com/help/pycharm/
