@@ -12,7 +12,7 @@ class MyTestCase(unittest.TestCase):
       self.assertEqual(result, ['test', 'test', 'test'])
       self.assertEqual(count, 3)
 
-    def test_no_count(self):
+    def test_token_not_found(self):
       result, count = normalize_and_count('Hello world', 'test')
       self.assertEqual(result, ['hello', 'world'])
       self.assertEqual(count, 0)
